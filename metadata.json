@@ -1,0 +1,6 @@
+{
+  "name": "Garantía Digital",
+  "description": "Billetera digital de garantías inteligente impulsada por IA para digitalizar tickets, detectar periodos de garantía, alertar antes del vencimiento y gestionar reclamaciones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
